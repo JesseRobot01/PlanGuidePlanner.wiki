@@ -37,7 +37,7 @@ Getting the project to build and run on Linux is easy if you use any modern and 
 
 ## Build dependencies
 * A C++ compiler capable of building C++17 code.
-* Qt Development tools 6.0 or newer (`qt6-base-dev qtchooser qt6-base-dev-tools libqt6core6` on Debian (testing/unstable) based systems).
+* Qt Development tools 6.0 or newer (`qt6-base-dev qtchooser qt6-base-dev-tools libqt6core6 qt6-tools-dev` on Debian (testing/unstable) based systems).
 * cmake 3.15 or newer (`cmake` on Debian-based system)
 * ninja (`ninja-build` on Debian-based systems)
 
