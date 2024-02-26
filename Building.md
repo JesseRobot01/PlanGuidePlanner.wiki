@@ -48,4 +48,13 @@ cmake -Bbuild
 cmake --build build
 ```
 
-**Note that there is currently no way to install and package them.**
+## Installing and running
+You can install this program to your computer by running:
+`sudo cmake --install build`
+
+And run it using: `studyguide`
+
+Or you could install it to a custom directory with:
+`cmake --install build --prefix install`
+
+ - If you want to install this to another directory you have to replace `--prefix install` with `--prefix <INSTALL_DIRECROTY>`
